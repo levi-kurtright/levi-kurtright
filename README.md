@@ -1,27 +1,30 @@
-### Hi, I'm Levi Kurtright 👋
+# Levi Kurtright
 
-**Enterprise delivery leader and Revenue Cloud architect who builds with AI every day.**
+**Enterprise technology director and hands-on AI builder**
 
-🌐 **Portfolio:** [levi-kurtright.github.io](https://levi-kurtright.github.io/), including the voice agents and how they work with Stripe
+I help executives decide where to invest, build working prototypes with their teams and lead delivery through launch. I’ve worked in enterprise technology since 2007 and consulting since 2014, delivering more than **$95M in enterprise work**.
 
-I help companies turn hard business problems, like how they quote, price, bill and serve customers, into working systems in production. I've worked in the Salesforce ecosystem since 2007, and today I lead AI-enabled enterprise delivery as an Engagement Delivery Director.
+[Portfolio](https://levi-kurtright.github.io/) · [Client work](https://levi-kurtright.github.io/#work) · [AI Lab](https://levi-kurtright.github.io/ai-lab/) · [LinkedIn](https://www.linkedin.com/in/levikurtright/)
 
-**What I've done**
-- 🚀 Led enterprise programs worth more than **$95M** combined, including a **9,000-seller** Revenue Cloud rollout for a global search and cloud company that was featured in a Dreamforce keynote
-- ⚡ Built a complete lead-to-cash pilot in **4 weeks** with Claude Code, against a typical 6–12 months, and won a global manufacturer's decision to replace its legacy system
-- 🤖 Built a production AI service agent that cut customer wait times from **hours in a queue to seconds**, using real-time data and strict guardrails
-- 🧭 Turned around three struggling programs worth more than **$55M** combined
-- 👥 Developed **40+ architects** and led global teams across North America, India, Latin America and the Philippines
+## Selected client work
 
-**How I work**
-Find the real problem → prove it fast with a working prototype → deliver it to production with clear guardrails → measure adoption and value.
+- **Production AI.** I built a 24/7 aviation support agent that checks coverage against live records and routes exceptions to specialists. Routine wait times fell [from minutes to seconds](https://levi-kurtright.github.io/#aviation).
+- **Technology investment.** In four weeks I built a prototype that reproduced a manufacturer’s pricing rules with its own data. It helped executives [select a platform for a $2.8M program](https://levi-kurtright.github.io/#platform).
+- **Enterprise architecture.** I led solution architecture for a sales platform serving about 9,000 sellers. Contract validation time [fell by more than 83%](https://levi-kurtright.github.io/#contracts), from 30 minutes to under five.
+- **Delivery leadership.** I owned staffing, budget and delivery for a $27M program across seven workstreams. I also wrote AI delivery playbooks and trained approximately 40 architects through a separate development program.
 
-**What I work with**
-Salesforce Revenue Cloud · CPQ · Agentforce · Data Cloud · Claude Code · ElevenLabs · MuleSoft · Workato · NetSuite · Stripe · Snowflake · Git / SFDX · Gearset · Copado · Azure DevOps
+## AI Lab · Agents for commerce and billing
 
-**Featured projects**
-Two voice AI agents built on ElevenLabs with Claude Haiku 5.5 and wired to Stripe Billing (test mode). The agents never calculate a number themselves: every price and charge comes from a deterministic service or from Stripe, and nothing is billed without a read-back and a clear yes. They are covered by 18 automated tests.
-- 💬 **Quinn: Voice Quoting Agent** (code available on request) takes a dealer's order by phone and turns the "yes" into a Stripe quote, invoice and subscription, with validated promo codes, Stripe Tax, mid-term changes with proration, usage-based print plans, prepaid credit, and a billing pause offered before any cancellation. AI purchasing agents can also connect over MCP to price an order and get a formal Stripe quote, which only a person can accept
-- 🎙️ **Riley: Dealer Billing Voice Agent** (code available on request) answers billing questions from live Stripe data, explains what each plan includes from Stripe Entitlements, issues credit notes within policy, explains usage charges and recovers failed card payments through Stripe-emailed payment links, the customer portal and a card retry only after a yes. Stripe webhooks open and close follow-ups automatically.
+What should a sales agent be allowed to do with a customer’s money? I built **Summit Office Supply**, a fictional distributor, to test that question in a sandbox. The agents handle conversations. Business systems calculate the prices and enforce approval rules.
 
-📫 [LinkedIn](https://www.linkedin.com/in/levikurtright/) · levi.michael@gmail.com
+| Inside the build | What you can explore |
+| --- | --- |
+| [Quinn, Riley and Dana](https://levi-kurtright.github.io/ai-lab/#agents) | Quinn quotes orders. Riley resolves billing questions. Dana plays the buyer so I can test how the agents handle a new order or discount request. |
+| [System architecture](https://levi-kurtright.github.io/ai-lab/#architecture) | Follow the TypeScript service on Cloudflare Workers from an ElevenLabs voice call or MCP request through Salesforce Revenue Cloud and Stripe. |
+| [Purchasing with MCP](https://levi-kurtright.github.io/ai-lab/#mcp) | A buyer’s agent can research, price, request and track a quote. Only the dealer can accept it. |
+| [AI usage billing](https://levi-kurtright.github.io/ai-lab/#usage) | My Apex integration sends negotiated rates to Metronome. The Worker sends Claude token usage separately. Stripe bills the dealer. |
+| [Testing and controls](https://levi-kurtright.github.io/ai-lab/#quality) | All 18 automated voice tests passed with simulated billing writes before I added Revenue Cloud. I check actual billing records separately in Stripe test mode. |
+
+[Try the pricing demo](https://levi-kurtright.github.io/ai-lab/#pricing) · [Read the illustrated build guide](https://levi-kurtright.github.io/ai-lab/commerce-and-billing.pdf) · [Request a live demo](mailto:levi.michael@gmail.com?subject=Summit%20Office%20Supply%20demo)
+
+The project uses synthetic dealer data. Source code is private and available on request.
