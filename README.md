@@ -15,16 +15,19 @@ I help executives decide where to invest, build working prototypes with their te
 
 ## AI Lab · Agents for commerce and billing
 
-What should a sales agent be allowed to do with a customer’s money? I built **Summit Office Supply**, a fictional distributor, to test that question in a sandbox. The agents handle conversations. Business systems calculate the prices and enforce approval rules.
+**When should a sales agent talk a customer out of an upgrade?** I built [Summit Office Supply](https://levi-kurtright.github.io/ai-lab/), a fictional distributor, to put that question to a working system. At 9,466 pages, the estimated bill is $102.59 including overages. The upgrade costs $199. [Change the volume](https://levi-kurtright.github.io/ai-lab/#handoff) and watch the recommendation change.
 
-| Inside the build | What you can explore |
+I connected ElevenLabs voice agents, a Shopify storefront and a remote Model Context Protocol (MCP) server to a TypeScript service on Cloudflare Workers. The business systems calculate prices, record approvals and issue invoices. The agents explain the options.
+
+| Decision | How I built it |
 | --- | --- |
-| [Quinn, Riley and Dana](https://levi-kurtright.github.io/ai-lab/#agents) | Quinn quotes orders. Riley resolves billing questions. Dana plays the buyer so I can test how the agents handle a new order or discount request. |
-| [System architecture](https://levi-kurtright.github.io/ai-lab/#architecture) | Follow the TypeScript service on Cloudflare Workers from an ElevenLabs voice call or MCP request through Salesforce Revenue Cloud and Stripe. |
-| [Purchasing with MCP](https://levi-kurtright.github.io/ai-lab/#mcp) | A buyer’s agent can research, price, request and track a quote. Only the dealer can accept it. |
-| [AI usage billing](https://levi-kurtright.github.io/ai-lab/#usage) | My Apex integration sends negotiated rates to Metronome. The Worker sends Claude token usage separately. Stripe bills the dealer. |
-| [Testing and controls](https://levi-kurtright.github.io/ai-lab/#quality) | All 18 automated voice tests passed with simulated billing writes before I added Revenue Cloud. I check actual billing records separately in Stripe test mode. |
+| [Who can commit to a purchase?](https://levi-kurtright.github.io/ai-lab/#mcp) | An AI buyer can browse, price, request and track a quote. Salesforce Revenue Cloud routes exceptions to a manager. The dealer accepts the offer. |
+| [Who can issue a credit?](https://levi-kurtright.github.io/ai-lab/#invoice-credit) | Riley previews the balance and asks for consent. The service checks previous credits, enforces a $100 limit per invoice and recognizes repeat requests. |
+| [What does one AI question cost?](https://levi-kurtright.github.io/ai-lab/#usage) | I built Summit Assist with Claude. Apex sends negotiated terms to Metronome. The Worker meters input and output separately. Stripe bills the dealer. |
+| [What happens when a payment fails?](https://levi-kurtright.github.io/ai-lab/#controls) | Stripe events drive Salesforce follow-up. A paid invoice triggers a check for other failed payments before the case closes. |
 
-[Try the pricing demo](https://levi-kurtright.github.io/ai-lab/#pricing) · [Read the illustrated build guide](https://levi-kurtright.github.io/ai-lab/commerce-and-billing.pdf) · [Request a live demo](mailto:levi.michael@gmail.com?subject=Summit%20Office%20Supply%20demo)
+I also built [Dana, an AI test buyer](https://levi-kurtright.github.io/ai-lab/#dana), to put Quinn through a sales conversation. I compare what the agent says with the transaction records. [All 18 automated voice tests passed](https://levi-kurtright.github.io/ai-lab/#quality) with simulated billing writes before I added Revenue Cloud. [See how I fixed and tested a handoff loop](https://levi-kurtright.github.io/ai-lab/#routing).
 
-The project uses synthetic dealer data. Source code is private and available on request.
+[Explore four architecture diagrams](https://levi-kurtright.github.io/ai-lab/#architecture) · [Read the illustrated build guide](https://levi-kurtright.github.io/ai-lab/commerce-and-billing.pdf) · [Request a live demo](mailto:levi.michael@gmail.com?subject=Summit%20Office%20Supply%20demo)
+
+This independent sandbox uses synthetic dealer data. The interactive examples run in your browser. Source code is private and available on request.
