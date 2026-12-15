@@ -30,4 +30,4 @@ I also built [Dana, an AI test buyer](https://www.levikurtright.com/ai-lab/voice
 
 [Explore four architecture diagrams](https://www.levikurtright.com/ai-lab/architecture/) · [Read the illustrated build guide](https://www.levikurtright.com/ai-lab/commerce-and-billing.pdf) · [Request a live demo](mailto:levi.michael@gmail.com?subject=Summit%20Office%20Supply%20demo)
 
-This independent sandbox uses synthetic dealer data. The interactive demos pair instant examples with read-only previews using Salesforce Revenue Cloud, Stripe and Metronome. Source code is private and available on request.
+This independent sandbox uses synthetic dealer data. The [seven interactive demos](https://www.levikurtright.com/demos/) include four read-only checks with Salesforce Revenue Cloud, Stripe and Metronome. Walk through an [MCP quote request](https://www.levikurtright.com/demos/#purchasing), [payment recovery](https://www.levikurtright.com/demos/#recovery) or [agent evaluation](https://www.levikurtright.com/demos/#testing) using local simulations. Source code is private and available on request.
